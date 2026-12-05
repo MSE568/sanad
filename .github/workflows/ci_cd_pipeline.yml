@@ -1,0 +1,45 @@
+name: SANAD v2.5.0-Audited CI/CD Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  backend-and-openapi-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify 70 OpenAPI Operations & 35 PostgreSQL Tables Contract
+        run: |
+          pip install pyyaml
+          python sanad_backend_api/scripts/verify_openapi_70_ops.py
+      - name: Install Backend Dependencies & Run Pytest Concurrency Suite
+        run: |
+          pip install -r sanad_backend_api/requirements-backend.txt pytest pytest-asyncio httpx
+          pytest sanad_backend_api/tests/ -v
+
+  mobile-and-web-flutter-accessibility-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.44.0"
+          channel: "stable"
+      - name: Run Flutter Mobile SFLOAT & 1.45x Elderly Accessibility Tests
+        working-directory: ./sanad_mobile_app
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+      - name: Run Flutter Web Portals (Screens 41 & 47) Verification
+        working-directory: ./sanad_web_portals
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test

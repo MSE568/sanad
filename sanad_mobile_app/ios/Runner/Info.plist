@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ar</string>
+	<key>CFBundleDisplayName</key>
+	<string>سَنَد</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>sanad_healthcare</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.5.0</string>
+	<key>CFBundleVersion</key>
+	<string>25</string>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>tel</string>
+		<string>telprompt</string>
+		<string>sms</string>
+	</array>
+	<key>NSCameraUsageDescription</key>
+	<string>يحتاج تطبيق سَنَد إلى الكاميرا لتصوير الروشتات الطبية ومسح رمز QR الخاص بالطبيب أو المرافق.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>يحتاج تطبيق سَنَد إلى الميكروفون للتحدث مع مساعد سَنَد الصوتي وإجراء مكالمات الطوارئ مع طبيبك ومرافقك.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>يستخدم تطبيق سَنَد التعرف الصوتي لفهم أوامرك الطبية باللهجة المصرية مثل تأكيد الجرعة أو تسجيل القياسات أو استغاثة الطوارئ.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>يحتاج تطبيق سَنَد إلى معرض الصور لرفع صورة الروشتة أو شهادة المؤهل العلمي أو تحديث صورتك الشخصية.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>يحتاج تطبيق سَنَد إلى موقعك الجغرافي لمشاركته فوراً مع الإسعاف ومرافقك العائلي عند الضغط على زر الطوارئ SOS.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>يستمر تطبيق سَنَد في تحديث موقعك الجغرافي أثناء حالة الطوارئ SOS النشطة فقط حتى إذا أُغلق قفل الشاشة لضمان وصول الإسعاف والمرافق إليك.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>يستخدم تطبيق سَنَد بصمة الوجه لتسجيل دخولك بسرعة وأمان عبر مفتاح Secure Enclave.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>يستخدم تطبيق سَنَد البلوتوث لقراءة قياسات ضغط الدم والنبض والأكسجين من أجهزتك الطبية المعتمدة تلقائياً.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>يقرأ تطبيق سَنَد مؤشرات ضغط الدم والنبض والأكسجين والسكر من ساعتك الذكية وأجهزتك الطبية لعرضها في سجلك الصحي ولطبيبك المعالج.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>fetch</string>
+		<string>location</string>
+		<string>remote-notification</string>
+		<string>voip</string>
+		<string>bluetooth-central</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneClassName</key>
+					<string>UIWindowScene</string>
+					<key>UISceneConfigurationName</key>
+					<string>flutter</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>

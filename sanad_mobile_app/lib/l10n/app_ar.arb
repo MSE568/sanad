@@ -1,0 +1,20 @@
+{
+  "@@locale": "ar",
+  "appTitle": "سَنَد — معك في كل خطوة",
+  "brandName": "سَنَد",
+  "brandTagline": "معك في كل خطوة",
+  "sosLabel": "طوارئ SOS",
+  "loginTitle": "تسجيل الدخول",
+  "logoutLabel": "تسجيل الخروج",
+  "medicationsTitle": "أدويتي اليومية",
+  "healthRecordTitle": "السجل الصحي والمؤشرات",
+  "careCircleTitle": "دائرة الرعاية",
+  "notificationsTitle": "الإشعارات والتنبيهات",
+  "settingsTitle": "الإعدادات",
+  "offlineModeBanner": "أنت في الوضع غير المتصل — يتم حفظ بياناتك محلياً ومزامنتها تلقائياً عند عودة الإنترنت",
+  "confirmDoseAction": "أخذت الجرعة الآن",
+  "snoozeDoseAction": "تأجيل ١٥ دقيقة",
+  "noMedicationsEmpty": "لا توجد أدوية مسجلة بعد. أضف دواءك الأول يدوياً أو بتصوير الروشتة.",
+  "noVitalsEmpty": "لا توجد قراءات حيوية مسجلة بعد. سجّل قياساً يدوياً أو عبر جهاز البلوتوث.",
+  "voiceAssistantTitle": "مساعد سَنَد الصوتي الذكي"
+}

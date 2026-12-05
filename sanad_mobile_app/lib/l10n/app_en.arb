@@ -1,0 +1,20 @@
+{
+  "@@locale": "en",
+  "appTitle": "SANAD — With You Every Step",
+  "brandName": "SANAD",
+  "brandTagline": "With You Every Step",
+  "sosLabel": "Emergency SOS",
+  "loginTitle": "Sign In",
+  "logoutLabel": "Sign Out",
+  "medicationsTitle": "My Daily Medications",
+  "healthRecordTitle": "Health Record & Vitals",
+  "careCircleTitle": "Care Circle",
+  "notificationsTitle": "Notifications & Alerts",
+  "settingsTitle": "Settings",
+  "offlineModeBanner": "Offline mode — data is stored encrypted locally and will sync automatically",
+  "confirmDoseAction": "Dose Taken",
+  "snoozeDoseAction": "Snooze 15m",
+  "noMedicationsEmpty": "No medications added yet. Add manually or scan a prescription.",
+  "noVitalsEmpty": "No vital readings recorded yet. Add manually or pair a BLE medical device.",
+  "voiceAssistantTitle": "SANAD Smart Voice Assistant"
+}

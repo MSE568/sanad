@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438042437218",
+    "project_id": "sanad-29ff5",
+    "storage_bucket": "sanad-29ff5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438042437218:android:fed4718f7cfa96f4b8533b",
+        "android_client_info": {
+          "package_name": "eg.gov.sanad.healthcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-X8wJeFCocnXZlvevJuaHUunI_ahZMRY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

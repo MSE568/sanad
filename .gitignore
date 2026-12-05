@@ -1,0 +1,42 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+infra/.env
+infra/certs/
+!infra/certs/.gitkeep
+**/firebase-service-account*.json
+**/*.pem
+**/*.key
+
+# Python & AI Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.hypothesis/
+.venv/
+venv/
+*.onnx
+*.pt
+*.safetensors
+backend_deploy.tar.gz
+
+# Flutter / Dart / Mobile Build Artifacts
+**/.dart_tool/
+**/.packages
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/local.properties
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

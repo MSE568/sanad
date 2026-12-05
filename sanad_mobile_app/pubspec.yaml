@@ -1,0 +1,103 @@
+name: sanad_healthcare
+description: "سَنَد — معك في كل خطوة | Smart Healthcare Assistant & Emergency Response System for Elderly People"
+publish_to: 'none'
+version: 2.5.0+25
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 1. STATE MANAGEMENT (17 BLOCS/CUBITS) & ARCHITECTURE
+  bloc: ^8.1.4
+  flutter_bloc: ^8.1.6
+  bloc_concurrency: ^0.2.5
+  equatable: ^2.0.5
+  get_it: ^8.0.2
+
+  # 2. RESPONSIVE UI, SCREENUTIL, LOCAL FONTS & CHARTS
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.0.10+1
+  shimmer: ^3.0.0
+  smooth_page_indicator: ^1.2.0+3
+  pinput: ^5.0.0
+  fl_chart: ^0.69.0
+
+  # 3. ENCRYPTED HIVE CE (11 BOXES) + READ-ONLY SQLITE FTS5 DRUG CATALOG IN PERSISTENT ISOLATE
+  hive_ce: 2.8.0+2
+  hive_ce_flutter: 2.2.0
+  sqlite3: ^2.4.6
+  sqlite3_flutter_libs: ^0.5.24
+  flutter_secure_storage: ^9.2.2
+  path_provider: ^2.1.4
+
+  # 4. NETWORKING, REST API, WEBSOCKETS & IANA TIMEZONES
+  dio: ^5.7.0
+  socket_io_client: ^2.0.3+1
+  connectivity_plus: ^6.0.5
+  timezone: ^0.9.4
+
+  # 5. ROUTING & NAVIGATION
+  go_router: ^14.2.7
+
+  # 6. CENTRALIZED AUDIO SESSION, VOICE RECORDING, OFFLINE STT & TTS
+  audio_session: ^0.1.21
+  record: ^7.0.0
+  speech_to_text: ^7.0.0
+  just_audio: ^0.9.40
+  flutter_tts: ^4.0.2
+
+  # 7. QR CODE, URL LAUNCHER & UTILITIES
+  qr_flutter: ^4.1.0
+  url_launcher: ^6.3.0
+  intl: any
+  uuid: ^4.5.0
+  crypto: ^3.0.5
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  firebase_messaging: ^17.1.0
+  firebase_storage: ^14.1.0
+  flutter_blue_plus: ^2.3.16
+  geolocator: ^14.0.2
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  mobile_scanner: ^7.5.0
+  image_picker: ^1.2.4
+  file_picker: ^11.0.3
+  livekit_client: ^2.5.4
+  flutter_local_notifications: ^18.0.1
+  pdf: ^3.13.1
+  share_plus: ^12.0.2
+  open_filex: ^5.0.0
+  package_info_plus: ^9.0.1
+  permission_handler: ^13.0.2
+  local_auth: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  bloc_test: ^9.1.7
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/illustrations/
+    - assets/illustrations/m1/
+    - assets/illustrations/m2/
+    - assets/illustrations/m3/
+    - assets/audio/
+    - assets/data/egyptian_drugs_atc_fts.db
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo/Cairo-Variable.ttf
+    - family: PlusJakartaSans
+      fonts:
+        - asset: assets/fonts/PlusJakartaSans/PlusJakartaSans-Variable.ttf
